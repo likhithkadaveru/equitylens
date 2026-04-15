@@ -1,0 +1,36 @@
+# EquityLens Configuration
+# -----------------------
+
+universe: sp100
+
+factor_weights:
+  value: 0.25
+  quality: 0.25
+  growth: 0.20
+  momentum: 0.20
+  risk: 0.10
+
+rebalance_frequency: monthly
+
+backtest:
+  start_date: "2020-01-01"
+  end_date: "2025-12-31"
+
+portfolio:
+  top_n: 20
+  weighting: equal
+  max_sector_weight: 0.30
+
+transaction_cost_bps: 10
+
+risk_free_rate: 0.04
+
+rating_buckets:
+  strong_candidate: 75   # score >= 75
+  watchlist: 55           # score >= 55
+  neutral: 35             # score >= 35
+  caution: 0              # score < 35
+
+penalty_rules:
+  max_debt_to_equity: 5.0
+  min_data_completeness: 0.5
